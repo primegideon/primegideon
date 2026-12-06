@@ -4,7 +4,7 @@
 <p></p>
 <div align="center">
   
-  <!-- The Badges -->
+  <!-- Profile Badges -->
   <a href="https://github.com/primegideon">
     <img src="https://komarev.com/ghpvc/?username=primegideon&label=PROFILE+VIEWS&style=for-the-badge&color=7C3AED&labelColor=212121" alt="Profile Views" />
   </a>
@@ -23,7 +23,7 @@
   <a href="#connect">Connect</a>
   <br><br>
 
-  <!-- The Glowing Divider -->
+  <!-- Section Divider -->
   <img src="assets/flux-divider.svg" alt="Divider" width="850" />
 </div>
 
@@ -35,7 +35,7 @@
 | 💻 [**Fullstack Development (Python)**](https://startocode.com/) <br> *STARTOCODE · One Million Coders Programme* <br><br> Architecting robust, scalable backend systems and integrating full-stack web applications. <br><br> <sub>`Python` · `JavaScript` · `MySQL` · `Flask`</sub> | ☁️ [**Future AWS Agentic AI Business Professional**](https://www.udacity.com/scholarships/aws-ai-ml-scholarship) <br> *Udacity Nanodegree · AWS AI & ML Scholars Program* <br><br> Leveraging AI for operational efficiency, focusing on AI-driven decision-making, workflow automation, and building BI solutions with AI agents. <br><br> <sub>`AI Agents` · `Amazon QuickSight` · `Workflow Automation` · `AI Strategy`</sub> |
 | 🛠️ [**Professional Data Engineer in Python**](https://www.datacamp.com/) <br> *DataCamp Career Track (Enrolled)* <br><br> Advanced curriculum focusing on production data pipelines, workflow orchestration, containerized environments, and big data transformations. <br><br> <sub>`PySpark` · `Apache Airflow` · `Docker` · `Data Pipelines`</sub> | 🌍 [**Data Science & Cloud Computing**](https://thriveafrica.co/) <br> *Thrive Africa Program* <br><br> Practical hands-on training analyzing large-scale datasets, querying cloud warehouses, and building interactive business intelligence reports. <br><br> <sub>`BigQuery` · `SQL` · `Looker Studio` · `AWS Cloud`</sub> |
 
- <!-- The Glowing Divider -->
+ <!-- Section Divider -->
   <img src="assets/flux-divider.svg" alt="Divider" width="850" />
 
  <br>
@@ -74,7 +74,7 @@
   <br><br>
 
 <div align="center">
-  <!-- Top Flux Divider -->
+  <!-- Section Divider -->
   <img src="assets/flux-divider.svg" alt="Divider" width="850" />
   
   <br><br>
@@ -90,7 +90,7 @@
 
   <br><br>
   
-  <!-- Bottom Flux Divider -->
+  <!-- Section Divider -->
   <img src="assets/flux-divider.svg" alt="Divider" width="850" />
 </div>
 
@@ -110,12 +110,12 @@
 </div>
 
 <br><br>
-  <!-- Bottom Flux Divider -->
+  <!-- Section Divider -->
   <img src="assets/flux-divider.svg" alt="Divider" width="850" />
 
 <br>
 
-<!-- ── NOW PLAYING ─────────────────────────────────────────────────────────── -->
+<!-- Now Playing -->
 <div align="center">
   <h3 id="now-playing">Now Playing</h3>
   <br>
@@ -125,7 +125,7 @@
     <img src="https://img.shields.io/badge/Open_on-YouTube_Music-FF0000?style=for-the-badge&logo=youtube-music&logoColor=white&labelColor=0d1117" alt="Open on YouTube Music" />
   </a>
   <br><br>
-  <!-- Bottom Flux Divider -->
+  <!-- Section Divider -->
   <img src="assets/flux-divider.svg" alt="Divider" width="850" />
 </div>
 
@@ -148,21 +148,21 @@
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
 <br><br>
-  <!-- Bottom Flux Divider -->
+  <!-- Section Divider -->
   <img src="assets/flux-divider.svg" alt="Divider" width="850" />
 </div>
 
 <br>
 
 <div align="center">
-  <!-- Dynamic Cyberpunk Quote Generator -->
+  <!-- Quote Widget -->
   <a href="https://github.com/piyushsuthar/github-readme-quotes">
     <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&backgroundColor=0D1117&quoteColor=FDF6E3&authorColor=7FB5E0&symbolColor=B362FF" alt="Random Programming Quote" />
   </a>
 </div>
 
 <div align="center">
-  <!-- Interactive Wavy SVG Banner -->
+  <!-- Footer Wave Banner -->
   <img src="assets/wave.svg" alt="Wavy Banner" width="850" />
 </div>
   
