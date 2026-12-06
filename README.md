@@ -144,7 +144,7 @@
   <a href="https://www.instagram.com/jst.achillguy/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://discord.com/channels/@me">
+  <a href="https://discord.com/users/1398645526433366078">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
 <br><br>
