@@ -149,9 +149,10 @@
   </a>
 <br><br>
   <!-- Bottom Flux Divider -->
-  <img src="assets/flux-divider.svg" alt="Divider" width="850" /> 
+  <img src="assets/flux-divider.svg" alt="Divider" width="850" />
+</div>
 
-  <br>
+<br>
 
 <div align="center">
   <!-- Dynamic Cyberpunk Quote Generator -->
@@ -163,6 +164,7 @@
 <div align="center">
   <!-- Interactive Wavy SVG Banner -->
   <img src="assets/wave.svg" alt="Wavy Banner" width="850" />
+</div>
   
 <br><br>
 
