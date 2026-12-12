@@ -9,7 +9,7 @@
       <path d="M29.718 15.25a13.67 13.67 0 0 0-9.991-12.476A1.747 1.747 0 0 0 18 1.25h-4c-.887 0-1.615.667-1.727 1.524A13.67 13.67 0 0 0 2.282 15.25H0v1.5h32v-1.5h-2.282zM12.25 4.337V13h1.5V3a.25.25 0 0 1 .25-.25h4a.25.25 0 0 1 .25.25v10h1.5V4.337a12.183 12.183 0 0 1 8.468 10.913H3.782A12.183 12.183 0 0 1 12.25 4.337z" fill="#FFFFFF"/>
     </mask>
   </defs>
-  <g transform="translate(40, 40) scale(5.5)">
+  <g transform="translate(32, 34) scale(6)">
     <!-- Helmet Gradient Fill -->
     <g mask="url(#bob-icon-mask)">
       <path fill="url(#bob-grad-fill)" d="M0 0h32v32H0z"/>
