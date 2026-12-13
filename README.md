@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero-art.png" alt="Creation of Adam ASCII Art" width="740" />
+  <img src="assets/hero-art.png" alt="Creation of Adam ASCII Art" width="100%" />
   <br><br>
   <a href="https://github.com/primegideon">
     <img src="https://komarev.com/ghpvc/?username=primegideon&label=Profile+Views&style=flat&color=007ec6" alt="Profile Views" height="22" />
@@ -9,12 +9,34 @@
   </a>&nbsp;
   <img src="https://img.shields.io/badge/Status-Leveling_Up-007ec6?style=flat" alt="Status: Leveling Up" height="22" />
   <br><br>
-  <img src="assets/flux-divider.svg" alt="Divider" width="740" />
+  <img src="assets/flux-divider.svg" alt="Divider" width="850" />
 </div>
 
+<h3 align="center" id="about">About Me</h3>
+
+```sql
+-- models/marts/profile.sql
+-- Background, core stack, and active learning roadmap.
+
+WITH learning AS (
+    SELECT 'Google Data Analytics Certificate'           AS program, 'Coursera'        AS provider, 'done' AS status UNION ALL
+    SELECT 'Future AWS Agentic AI Business Professional' AS program, 'Udacity · AWS'   AS provider, 'done' AS status UNION ALL
+    SELECT 'Fullstack Development (Python)'              AS program, 'STARTOCODE'      AS provider, 'done' AS status UNION ALL
+    SELECT 'Data Science & Cloud Computing'              AS program, 'Thrive Africa'   AS provider, 'done' AS status UNION ALL
+    SELECT 'Professional Data Engineer in Python'        AS program, 'DataCamp'        AS provider, 'live' AS status UNION ALL
+    SELECT 'Analytics Engineer Roadmap'                  AS program, 'Analyst Builder' AS provider, 'soon' AS status
+)
+
+SELECT
+    'BSc Actuarial Science (Final Year)'        AS education,
+    'Data & Analytics Engineering'              AS focus,
+    ARRAY['Python', 'SQL', 'dbt', 'AWS']        AS core_stack,
+    ARRAY['Basketball', 'YouTube Music']        AS off_duty,
+    (SELECT ARRAY_AGG(program) FROM learning)   AS certifications;
+```
+
 <div align="center">
-  <h3 id="about">About Me</h3>
-  <img src="assets/about.svg" alt="About Me" width="740" />
+  <img src="assets/flux-divider.svg" alt="Divider" width="850" />
 </div>
 
 <div align="center">
@@ -38,7 +60,7 @@
     <img src="assets/icons/quick.svg" alt="Amazon Quick" title="Amazon Quick" width="48" height="48" />&nbsp;
     <img src="assets/icons/evidence.svg" alt="Evidence.dev" title="Evidence.dev" width="48" height="48" />
   </p>
-  <img src="assets/flux-divider.svg" alt="Divider" width="740" />
+  <img src="assets/flux-divider.svg" alt="Divider" width="850" />
 </div>
 
 <div align="center">
@@ -47,7 +69,7 @@
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=primegideon&theme=dark&hide_border=true&background=0D1117&ring=B362FF&fire=00FFFF&currStreakNum=B362FF&currStreakLabel=00FFFF&sideNums=7FB5E0&sideLabels=58A6FF&dates=3FB950" alt="GitHub Streak" />
   </a>
   <br><br>
-  <img src="assets/flux-divider.svg" alt="Divider" width="740" />
+  <img src="assets/flux-divider.svg" alt="Divider" width="850" />
 </div>
 
 <div align="center">
@@ -58,7 +80,7 @@
     <img src="https://img.shields.io/badge/Open_on-YouTube_Music-FF0000?style=for-the-badge&logo=youtube-music&logoColor=white&labelColor=0d1117" alt="Open on YouTube Music" />
   </a>
   <br><br>
-  <img src="assets/flux-divider.svg" alt="Divider" width="740" />
+  <img src="assets/flux-divider.svg" alt="Divider" width="850" />
 </div>
 
 <div align="center">
