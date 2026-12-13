@@ -19,20 +19,33 @@
 -- Background, core stack, and active learning roadmap.
 
 WITH learning AS (
-    SELECT 'Google Data Analytics Certificate'           AS program, 'Coursera'        AS provider, 'done' AS status UNION ALL
-    SELECT 'Future AWS Agentic AI Business Professional' AS program, 'Udacity · AWS'   AS provider, 'done' AS status UNION ALL
-    SELECT 'Fullstack Development (Python)'              AS program, 'STARTOCODE'      AS provider, 'done' AS status UNION ALL
-    SELECT 'Data Science & Cloud Computing'              AS program, 'Thrive Africa'   AS provider, 'done' AS status UNION ALL
-    SELECT 'Professional Data Engineer in Python'        AS program, 'DataCamp'        AS provider, 'live' AS status UNION ALL
-    SELECT 'Analytics Engineer Roadmap'                  AS program, 'Analyst Builder' AS provider, 'soon' AS status
+    SELECT
+        'Future AWS Agentic AI Business Professional' AS program,
+        'Udacity · AWS'                               AS provider,
+        'done'                                        AS status
+    UNION ALL
+    SELECT
+        'Fullstack Development (Python)',
+        'STARTOCODE',
+        'live'
+    UNION ALL
+    SELECT
+        'AWS Cloud Computing (University Edition)',
+        'AmaliTech',
+        'soon'
+    UNION ALL
+    SELECT
+        'Data Engineering Zoomcamp',
+        'DataTalks.Club',
+        'soon'
 )
 
 SELECT
-    'BSc Actuarial Science (Final Year)'        AS education,
-    'Data & Analytics Engineering'              AS focus,
-    ARRAY['Python', 'SQL', 'dbt', 'AWS']        AS core_stack,
-    ARRAY['Basketball', 'YouTube Music']        AS off_duty,
-    (SELECT ARRAY_AGG(program) FROM learning)   AS certifications;
+    'BSc Actuarial Science (Final Year)'      AS education,
+    'Data & Analytics Engineering'            AS focus,
+    ARRAY['Python', 'SQL', 'dbt', 'AWS']      AS core_stack,
+    ARRAY['Basketball', 'YouTube Music']      AS off_duty,
+    (SELECT ARRAY_AGG(program) FROM learning) AS certifications;
 ```
 
 <div align="center">
