@@ -18,34 +18,23 @@
 -- models/marts/profile.sql
 -- Background, core stack, and active learning roadmap.
 
-WITH learning AS (
-    SELECT
-        'Future AWS Agentic AI Business Professional' AS program,
-        'Udacity · AWS'                               AS provider,
-        'done'                                        AS status
-    UNION ALL
-    SELECT
-        'Fullstack Development (Python)',
-        'STARTOCODE',
-        'live'
-    UNION ALL
-    SELECT
-        'AWS Cloud Computing (University Edition)',
-        'AmaliTech',
-        'soon'
-    UNION ALL
-    SELECT
-        'Data Engineering Zoomcamp',
-        'DataTalks.Club',
-        'soon'
+WITH learning(program, provider, status) AS (
+    VALUES
+        ('Future AWS Agentic AI Business', 'Udacity · AWS',  'done'),
+        ('Fullstack Development (Python)', 'STARTOCODE',     'live'),
+        ('AWS Cloud Computing (Uni Ed.)',  'AmaliTech',      'soon'),
+        ('Data Engineering Zoomcamp',      'DataTalks.Club', 'soon')
 )
 
 SELECT
-    'BSc Actuarial Science (Final Year)'      AS education,
-    'Data & Analytics Engineering'            AS focus,
-    ARRAY['Python', 'SQL', 'dbt', 'AWS']      AS core_stack,
-    ARRAY['Basketball', 'YouTube Music']      AS off_duty,
-    (SELECT ARRAY_AGG(program) FROM learning) AS certifications;
+    'BSc Actuarial Science (Final Year)'   AS education,
+    'Data & Analytics Engineering'         AS focus,
+    ARRAY['Python', 'SQL', 'dbt', 'AWS']   AS core_stack,
+    ARRAY['Basketball', 'YouTube Music']   AS off_duty,
+    (
+        SELECT ARRAY_AGG(program || ' [' || status || ']')
+        FROM learning
+    )                                      AS learning_roadmap;
 ```
 
 <div align="center">
@@ -86,7 +75,7 @@ SELECT
 </div>
 
 <div align="center">
-  <h3 id="now-playing">Now Playing</h3>
+  <h3 id="now-playing">Currently Spinning</h3>
   <img src="https://now-playing-rho.vercel.app/api/nowplaying" alt="Now Playing" width="740" />
   <br><br>
   <a href="https://now-playing-rho.vercel.app/api/yt">
