@@ -1,59 +1,53 @@
-```text
-         ........
-     .:**************:::...                                                                :::::
-:::************************:.                                                      .::::********
-***:::::....:*****************:...                                      .:::::::****************
-***:.........:********:..:::::::::*:                  ...::::::::::********::*:..::*************
-::..........  .**::****:..........:::.             .:::::*******::*******:.........:::::::::::*:
-.......:..      .::*******:..  ....  .:.           ..:     ..::::***::::........................
-........             .:**::.:.  ....  ..        .           :**::::::.......::.            ...::
-.....                     ..::             :::::          ::*::::..:::::::::.
-.                                                         .:*.:::: ..:....
-                                                           .*:::: .::.
-                                                            :.::: .:.
-```
-
 <div align="center">
-  <img src="assets/flux-divider.svg" alt="Divider" width="850" />
+  <img src="assets/hero-art.png" alt="Creation of Adam ASCII Art" width="740" />
+  <br><br>
+  <a href="https://github.com/primegideon">
+    <img src="https://komarev.com/ghpvc/?username=primegideon&label=Profile+Views&style=flat&color=007ec6" alt="Profile Views" height="22" />
+  </a>&nbsp;
+  <a href="https://github.com/primegideon?tab=followers">
+    <img src="https://img.shields.io/github/followers/primegideon?label=Followers&style=flat&logo=github&color=007ec6" alt="Followers" height="22" />
+  </a>&nbsp;
+  <img src="https://img.shields.io/badge/Status-Leveling_Up-007ec6?style=flat" alt="Status: Leveling Up" height="22" />
+  <br><br>
+  <img src="assets/flux-divider.svg" alt="Divider" width="740" />
 </div>
 
-<h3 align="center" id="about">About Me</h3>
-
-```bash
-primegideon@cloud:~$ whoami --details
-> Role     : Actuarial Science Student (Final Year)
-> Focus    : Data & Analytics Engineering
-> Stack    : Python | SQL | dbt | Spark | AWS
-> Off-Duty : Basketball & YouTube Music
-
-primegideon@cloud:~$ ls ./learning
-[done] Google Data Analytics Certificate     · Coursera
-[soon] Analytics Engineer Roadmap            · Analyst Builder
-[live] Professional Data Engineer in Python  · DataCamp
-```
+<div align="center">
+  <h3 id="about">About Me</h3>
+  <img src="assets/about.svg" alt="About Me" width="740" />
+</div>
 
 <div align="center">
   <h4>Tools &amp; Technologies</h4>
   <p>
-    <img src="assets/icons/python.svg" alt="Python" title="Python" width="32" height="32" />&nbsp;&nbsp;
-    <img src="assets/icons/sql.svg" alt="SQL" title="SQL" width="32" height="32" />&nbsp;&nbsp;
-    <img src="assets/icons/bash.svg" alt="Bash" title="Bash" width="32" height="32" />&nbsp;&nbsp;
-    <img src="assets/icons/git.svg" alt="Git" title="Git" width="32" height="32" />&nbsp;&nbsp;
-    <img src="assets/icons/docker.svg" alt="Docker" title="Docker" width="32" height="32" />&nbsp;&nbsp;
-    <img src="assets/icons/aws.svg" alt="AWS" title="AWS" width="32" height="32" />&nbsp;&nbsp;
-    <img src="assets/icons/spark.svg" alt="Apache Spark" title="Apache Spark" width="32" height="32" />&nbsp;&nbsp;
-    <img src="assets/icons/databricks.svg" alt="Databricks" title="Databricks" width="32" height="32" />
+    <img src="assets/icons/python.svg" alt="Python" title="Python" width="48" height="48" />&nbsp;
+    <img src="assets/icons/bash.svg" alt="Bash / Shell" title="Bash / Shell" width="48" height="48" />&nbsp;
+    <img src="assets/icons/git.svg" alt="Git" title="Git" width="48" height="48" />&nbsp;
+    <img src="assets/icons/github.svg" alt="GitHub" title="GitHub" width="48" height="48" />&nbsp;
+    <img src="assets/icons/vscode.svg" alt="VS Code" title="VS Code" width="48" height="48" />&nbsp;
+    <img src="assets/icons/antigravity.svg" alt="Antigravity" title="Antigravity" width="48" height="48" />&nbsp;
+    <img src="assets/icons/bob.svg" alt="IBM Bob" title="IBM Bob" width="48" height="48" />&nbsp;
+    <img src="assets/icons/aws.svg" alt="AWS" title="AWS" width="48" height="48" />
     <br><br>
-    <img src="assets/icons/airflow.svg" alt="Apache Airflow" title="Apache Airflow" width="32" height="32" />&nbsp;&nbsp;
-    <img src="assets/icons/dbt.svg" alt="dbt" title="dbt" width="32" height="32" />&nbsp;&nbsp;
-    <img src="assets/icons/snowflake.svg" alt="Snowflake" title="Snowflake" width="32" height="32" />&nbsp;&nbsp;
-    <img src="assets/icons/fabric.svg" alt="Microsoft Fabric" title="Microsoft Fabric" width="32" height="32" />&nbsp;&nbsp;
-    <img src="assets/icons/powerbi.svg" alt="Power BI" title="Power BI" width="32" height="32" />&nbsp;&nbsp;
-    <img src="assets/icons/tableau.svg" alt="Tableau" title="Tableau" width="32" height="32" />&nbsp;&nbsp;
-    <img src="assets/icons/looker.svg" alt="Looker Studio" title="Looker Studio" width="32" height="32" />&nbsp;&nbsp;
-    <img src="assets/icons/excel.svg" alt="Excel" title="Excel" width="32" height="32" />
+    <img src="assets/icons/docker.svg" alt="Docker" title="Docker" width="48" height="48" />&nbsp;
+    <img src="assets/icons/dbt.svg" alt="dbt" title="dbt" width="48" height="48" />&nbsp;
+    <img src="assets/icons/duckdb.svg" alt="DuckDB" title="DuckDB" width="48" height="48" />&nbsp;
+    <img src="assets/icons/fabric.svg" alt="Microsoft Fabric" title="Microsoft Fabric" width="48" height="48" />&nbsp;
+    <img src="assets/icons/looker.svg" alt="Looker Studio" title="Looker Studio" width="48" height="48" />&nbsp;
+    <img src="assets/icons/excel.svg" alt="Microsoft Excel" title="Microsoft Excel" width="48" height="48" />&nbsp;
+    <img src="assets/icons/quick.svg" alt="Amazon Quick" title="Amazon Quick" width="48" height="48" />&nbsp;
+    <img src="assets/icons/evidence.svg" alt="Evidence.dev" title="Evidence.dev" width="48" height="48" />
   </p>
-  <img src="assets/flux-divider.svg" alt="Divider" width="850" />
+  <img src="assets/flux-divider.svg" alt="Divider" width="740" />
+</div>
+
+<div align="center">
+  <h3 id="stats">Commit Chronicles</h3>
+  <a href="https://github.com/primegideon">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=primegideon&theme=dark&hide_border=true&background=0D1117&ring=B362FF&fire=00FFFF&currStreakNum=B362FF&currStreakLabel=00FFFF&sideNums=7FB5E0&sideLabels=58A6FF&dates=3FB950" alt="GitHub Streak" />
+  </a>
+  <br><br>
+  <img src="assets/flux-divider.svg" alt="Divider" width="740" />
 </div>
 
 <div align="center">
@@ -64,19 +58,19 @@ primegideon@cloud:~$ ls ./learning
     <img src="https://img.shields.io/badge/Open_on-YouTube_Music-FF0000?style=for-the-badge&logo=youtube-music&logoColor=white&labelColor=0d1117" alt="Open on YouTube Music" />
   </a>
   <br><br>
-  <img src="assets/flux-divider.svg" alt="Divider" width="850" />
+  <img src="assets/flux-divider.svg" alt="Divider" width="740" />
 </div>
 
 <div align="center">
   <h3 id="connect">Let's Connect</h3>
   <a href="mailto:gideon.owusu006@stu.ucc.edu.gh">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" alt="Gmail" title="Gmail" width="42" height="42" />
+  </a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/gideon-amoah09/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" alt="LinkedIn" title="LinkedIn" width="42" height="42" />
+  </a>&nbsp;&nbsp;
   <a href="https://discord.com/users/1398645526433366078">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+    <img src="https://skillicons.dev/icons?i=discord&theme=dark" alt="Discord" title="Discord" width="42" height="42" />
   </a>
   <br><br>
   <sub>See pinned repositories below for featured projects.</sub>

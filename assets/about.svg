@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="282" viewBox="0 0 740 282">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a1f2e" />
+      <stop offset="100%" stop-color="#111520" />
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#00FFFF" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#B362FF" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card -->
+  <rect x="0.75" y="0.75" width="738.5" height="280.5" rx="12" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.5" />
+
+  <!-- Window Header -->
+  <circle cx="24" cy="20" r="5" fill="#ff5f56" opacity="0.85" />
+  <circle cx="42" cy="20" r="5" fill="#ffbd2e" opacity="0.85" />
+  <circle cx="60" cy="20" r="5" fill="#27c93f" opacity="0.85" />
+  <text x="370" y="24" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#8b949e">primegideon@cloud: ~</text>
+  <line x1="1" y1="38" x2="739" y2="38" stroke="#ffffff" stroke-opacity="0.07" />
+
+  <!-- whoami -->
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5">
+    <text x="28" y="66">
+      <tspan fill="#00FFFF">$</tspan>
+      <tspan fill="#e6edf3"> whoami --details</tspan>
+    </text>
+
+    <text x="28" y="92">
+      <tspan fill="#B362FF">Role    </tspan>
+      <tspan fill="#555e6a"> : </tspan>
+      <tspan fill="#e6edf3">Actuarial Science Student (Final Year)</tspan>
+    </text>
+    <text x="28" y="114">
+      <tspan fill="#B362FF">Focus   </tspan>
+      <tspan fill="#555e6a"> : </tspan>
+      <tspan fill="#e6edf3">Data &amp; Analytics Engineering</tspan>
+    </text>
+    <text x="28" y="136">
+      <tspan fill="#B362FF">Stack   </tspan>
+      <tspan fill="#555e6a"> : </tspan>
+      <tspan fill="#79C0FF">Python · SQL · dbt · Spark · AWS</tspan>
+    </text>
+    <text x="28" y="158">
+      <tspan fill="#B362FF">Off-Duty</tspan>
+      <tspan fill="#555e6a"> : </tspan>
+      <tspan fill="#e6edf3">Basketball &amp; YouTube Music</tspan>
+    </text>
+
+    <!-- learning -->
+    <text x="28" y="190">
+      <tspan fill="#00FFFF">$</tspan>
+      <tspan fill="#e6edf3"> ls ./learning</tspan>
+    </text>
+
+    <text x="28" y="216">
+      <tspan fill="#3FB950">[done]</tspan>
+      <tspan fill="#e6edf3"> Google Data Analytics Certificate     </tspan>
+      <tspan fill="#8b949e">· Coursera</tspan>
+    </text>
+    <text x="28" y="238">
+      <tspan fill="#00FFFF">[live]</tspan>
+      <tspan fill="#e6edf3"> Professional Data Engineer in Python  </tspan>
+      <tspan fill="#8b949e">· DataCamp</tspan>
+    </text>
+    <text x="28" y="260">
+      <tspan fill="#B362FF">[soon]</tspan>
+      <tspan fill="#e6edf3"> Analytics Engineer Roadmap            </tspan>
+      <tspan fill="#8b949e">· Analyst Builder</tspan>
+    </text>
+  </g>
+</svg>
