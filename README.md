@@ -21,8 +21,8 @@
 WITH learning(program, provider, status) AS (
     VALUES
         ('Future AWS Agentic AI Business', 'Udacity · AWS',  'done'),
-        ('Fullstack Development (Python)', 'STARTOCODE',     'live'),
-        ('AWS Cloud Training (Uni Ed.)',  'AmaliTech',      'soon'),
+        ('Fullstack Development (Python)', 'STARTOCODE · OMCP',  'live'),
+        ('AWS Cloud Training (Uni Ed.)',  'AmaliTech',  'soon'),
         ('Data Engineering Zoomcamp',      'DataTalks.Club', 'soon')
 )
 
